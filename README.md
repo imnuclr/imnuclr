@@ -14,5 +14,5 @@
 <br>
 
 <p align="center">
-  <a href="https://imnuclr.runs-on.dev">imnuclr.runs-on.dev</a> · <a href="https://imnuclr.runs-on.dev/contact">Contact me</a>
+  <a href="https://imnuclr.dev">imnuclr.dev</a> · <a href="https://imnuclr.dev/contact">Contact me</a>
 </p>
