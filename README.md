@@ -1,18 +1,31 @@
-<h2 align="center">haiii i'm imnuclr</h2>
-<p align="center"><i>currently deep in caelestia shell.</i></p>
+<div align="center">
 
-<br>
+# haiii, i'm imnuclr
 
-<h3 align="center">Currently building</h3>
+A-level CS student in the UK.
 
-- **Home Assistant Server** - HAOS running as a VM on Proxmox, Zigbee smart home (SONOFF dongle + Philips Hue), in a self-designed 3D-printed 10" rack
-- **Home Dashboard** - self-hosted, FastAPI + SQLite + WebSockets, served via Caddy in Docker
-- **Photo Culling App** - FastAPI + vanilla JS + SQLite tool for sorting photography keepers, keyboard-driven workflow
-- **Multiplayer Tag Game** - 3D tag game in Godot 4 (GDScript), host-authoritative netcode via ENetMultiplayerPeer
-- **Smart Home Display** - ESP32 e-paper display showing live smart home info
+Currently working on [cykler-caelestia](https://github.com/imnuclr/caelestia) with [cykler](https://github.com/cykler01), a Caelestia shell setup for Hyprland. Also running a Proxmox homelab with Home Assistant, and building a CanSat for a competition.
 
-<br>
+I also do photography: [@shotbycharliec](https://instagram.com/shotbycharliec).
 
-<p align="center">
-  <a href="https://imnuclr.dev">imnuclr.dev</a> · <a href="https://imnuclr.dev/contact">Contact me</a>
-</p>
+---
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,qt,godot,arduino,linux,docker,raspberrypi,git&theme=dark" />
+
+---
+
+### GitHub Stats
+
+<img src="https://raw.githubusercontent.com/imnuclr/imnuclr/output/streak.svg" />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/imnuclr/imnuclr/output/activity-graph.svg" width="100%" />
+
+---
+
+[imnuclr.dev](https://imnuclr.dev) · [Games](https://imnuclr.dev/games) · [Contact me](https://imnuclr.dev/contact)
+
+</div>
