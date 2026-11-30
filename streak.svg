@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}
+.t{fill:#1f2328}.m{fill:#59636e}.g{stroke:#eaeef2}
+.bar{fill:#2da44e}.bar0{fill:#ebedf0}.acc{fill:#2da44e}.ring{stroke:#2da44e}.div{stroke:#d0d7de}
+@media (prefers-color-scheme:dark){
+.bg{fill:#0d1117;stroke:#30363d}
+.t{fill:#e6edf3}.m{fill:#9198a1}.g{stroke:#21262d}
+.bar{fill:#39d353}.bar0{fill:#161b22}.acc{fill:#39d353}.ring{stroke:#39d353}.div{stroke:#30363d}
+}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="839" height="119" rx="6" stroke-width="1"/>
+<line class="div" x1="280.0" y1="24" x2="280.0" y2="96" stroke-width="1"/>
+<line class="div" x1="560.0" y1="24" x2="560.0" y2="96" stroke-width="1"/>
+<text class="t" x="140.0" y="52" font-size="26" font-weight="600" text-anchor="middle">778</text>
+<text class="t" x="140.0" y="76" font-size="13" text-anchor="middle">Total contributions</text>
+<text class="m" x="140.0" y="95" font-size="11" text-anchor="middle">Since Dec 2, 2025</text>
+<text class="acc" x="420.0" y="52" font-size="26" font-weight="600" text-anchor="middle">2 days</text>
+<text class="t" x="420.0" y="76" font-size="13" text-anchor="middle">Current streak</text>
+<text class="m" x="420.0" y="95" font-size="11" text-anchor="middle">Nov 28 - Nov 29</text>
+<text class="t" x="700.0" y="52" font-size="26" font-weight="600" text-anchor="middle">15 days</text>
+<text class="t" x="700.0" y="76" font-size="13" text-anchor="middle">Longest streak</text>
+<text class="m" x="700.0" y="95" font-size="11" text-anchor="middle">Sep 18 - Oct 2</text>
+</svg>
