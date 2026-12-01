@@ -18,11 +18,15 @@ I also do photography: [@shotbycharliec](https://instagram.com/shotbycharliec).
 
 ### GitHub Stats
 
-<img src="https://raw.githubusercontent.com/imnuclr/imnuclr/output/streak.svg" width="100%" />
+<img src="https://imnuclr.dev/api/readme/streak.svg" width="100%" />
 
 <br>
 
-<img src="https://raw.githubusercontent.com/imnuclr/imnuclr/output/activity-graph.svg" width="100%" />
+<img src="https://imnuclr.dev/api/readme/heatmap.svg" width="100%" />
+
+<br>
+
+<img src="https://imnuclr.dev/api/readme/graph.svg" width="100%" />
 
 ---
 
