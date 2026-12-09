@@ -4,6 +4,10 @@
 
 <br>
 
+<a href="https://imnuclr.dev/#github"><img src="https://imnuclr.dev/api/readme/today.svg" width="100%" alt="What I've done today"></a>
+
+<br>
+
 <a href="https://imnuclr.dev"><img src="https://imnuclr.dev/api/readme/link/site.svg" width="18%" alt="imnuclr.dev"></a>&nbsp;
 <a href="https://imnuclr.dev/#projects"><img src="https://imnuclr.dev/api/readme/link/projects.svg" width="18%" alt="Projects"></a>&nbsp;
 <a href="https://imnuclr.dev/games"><img src="https://imnuclr.dev/api/readme/link/games.svg" width="18%" alt="Games"></a>&nbsp;
