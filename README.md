@@ -1,35 +1,30 @@
 <div align="center">
 
-# haiii, i'm imnuclr
-
-A-level CS student in the UK.
-
-Currently working on [cykler-caelestia](https://github.com/imnuclr/caelestia) with [cykler](https://github.com/cykler01), a Caelestia shell setup for Hyprland. Also running a Proxmox homelab with Home Assistant, and building a CanSat for a competition.
-
-I also do photography: [@shotbycharliec](https://instagram.com/shotbycharliec).
-
----
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,qt,godot,arduino,linux,docker,raspberrypi,git&theme=dark" />
-
----
-
-### GitHub Stats
-
-<img src="https://imnuclr.dev/api/readme/streak.svg" width="100%" />
+<a href="https://imnuclr.dev"><img src="https://imnuclr.dev/api/readme/hero.svg" width="100%" alt="imnuclr: A-level CS student building shells, homelabs and a satellite."></a>
 
 <br>
 
-<img src="https://imnuclr.dev/api/readme/heatmap.svg" width="100%" />
+<a href="https://imnuclr.dev"><img src="https://imnuclr.dev/api/readme/link/site.svg" width="18%" alt="imnuclr.dev"></a>&nbsp;
+<a href="https://imnuclr.dev/#projects"><img src="https://imnuclr.dev/api/readme/link/projects.svg" width="18%" alt="Projects"></a>&nbsp;
+<a href="https://imnuclr.dev/games"><img src="https://imnuclr.dev/api/readme/link/games.svg" width="18%" alt="Games"></a>&nbsp;
+<a href="https://instagram.com/shotbycharliec"><img src="https://imnuclr.dev/api/readme/link/photos.svg" width="18%" alt="Photography: @shotbycharliec"></a>&nbsp;
+<a href="https://imnuclr.dev/contact"><img src="https://imnuclr.dev/api/readme/link/contact.svg" width="18%" alt="Contact"></a>
 
 <br>
 
-<img src="https://imnuclr.dev/api/readme/graph.svg" width="100%" />
+<a href="https://imnuclr.dev/#now"><img src="https://imnuclr.dev/api/readme/now.svg" width="58%" alt="What I'm working on right now"></a>&nbsp;&nbsp;
+<img src="https://imnuclr.dev/api/readme/streak-ring.svg" width="38.2%" alt="Contribution streak">
 
----
+<br>
 
-[imnuclr.dev](https://imnuclr.dev) · [Games](https://imnuclr.dev/games) · [Contact me](https://imnuclr.dev/contact)
+<img src="https://imnuclr.dev/api/readme/toolbox.svg" width="100%" alt="Toolbox: the languages and tools I use">
+
+<br>
+
+<img src="https://imnuclr.dev/api/readme/year.svg" width="100%" alt="A year of commits, and the languages across my repos">
+
+<br>
+
+<sub>Drawn live by <a href="https://imnuclr.dev">imnuclr.dev</a></sub>
 
 </div>
