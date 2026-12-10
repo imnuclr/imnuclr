@@ -10,16 +10,16 @@
 <a href="https://imnuclr.dev/contact"><img src="https://imnuclr.dev/api/readme/link/contact.svg?v=3" width="18%" alt="Contact"></a>
 </p>
 
-<p><a href="https://imnuclr.dev/#github"><img src="https://imnuclr.dev/api/readme/today.svg?v=3" width="100%" alt="What I've done today"></a></p>
+<p><a href="https://imnuclr.dev/#github"><img src="https://imnuclr.dev/api/readme/today?v=4" width="100%" alt="What I've done today"></a></p>
 
 <p>
-<a href="https://imnuclr.dev/#now"><img src="https://imnuclr.dev/api/readme/now.svg?v=3" width="58%" alt="What I'm working on right now"></a>&nbsp;&nbsp;
-<img src="https://imnuclr.dev/api/readme/streak-ring.svg?v=3" width="38.2%" alt="Contribution streak">
+<a href="https://imnuclr.dev/#now"><img src="https://imnuclr.dev/api/readme/now?v=4" width="58%" alt="What I'm working on right now"></a>&nbsp;&nbsp;
+<img src="https://imnuclr.dev/api/readme/streak-ring?v=4" width="38.2%" alt="Contribution streak">
 </p>
 
 <p><img src="https://imnuclr.dev/api/readme/toolbox.svg?v=3" width="100%" alt="Toolbox: the languages and tools I use"></p>
 
-<p><img src="https://imnuclr.dev/api/readme/year.svg?v=3" width="100%" alt="A year of commits, and the languages across my repos"></p>
+<p><img src="https://imnuclr.dev/api/readme/year?v=4" width="100%" alt="A year of commits, and the languages across my repos"></p>
 
 <p><sub>Drawn live by <a href="https://imnuclr.dev">imnuclr.dev</a></sub></p>
 
